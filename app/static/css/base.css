@@ -1,0 +1,144 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+
+
+/* ===========================
+   Variables
+=========================== */
+
+:root{
+
+    --primary:#486C6F;
+    --secondary:#E9E2D7;
+    --white:#FAFAF8;
+    --gold:#C9A96A;
+    --gray:#6F6F6F;
+    --shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+
+    direction:rtl;
+
+    font-family:'Vazirmatn',sans-serif;
+
+    background:var(--secondary);
+
+    color:#333;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+/* ===========================
+   Images
+=========================== */
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+
+/* ===========================
+   Buttons
+=========================== */
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+
+/* ===========================
+   Main
+=========================== */
+
+main{
+
+    width:95%;
+
+    margin:auto;
+
+    padding-top:40px;
+
+    padding-bottom:80px;
+
+}
+
+
+/* ===========================
+   ScrollBar
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--secondary);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#345154;
+
+}

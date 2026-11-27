@@ -1,0 +1,120 @@
+/* ===========================================
+   Laptop
+=========================================== */
+
+@media(max-width:1200px){
+
+    .products-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+}
+
+
+/* ===========================================
+   Tablet
+=========================================== */
+
+@media(max-width:992px){
+
+    .logo a{
+
+        font-size:34px;
+
+    }
+
+    .menu{
+
+        gap:20px;
+
+    }
+
+    .products-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+/* ===========================================
+   Mobile
+=========================================== */
+
+@media(max-width:768px){
+
+    .header{
+
+        padding:20px;
+
+    }
+
+    .menu{
+
+        flex-direction:column;
+
+        gap:12px;
+
+    }
+
+    .icons{
+
+        margin-top:15px;
+
+    }
+
+    .products-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .product-card img{
+
+        height:260px;
+
+    }
+
+    .search-box input{
+
+        width:95%;
+
+    }
+
+}
+
+
+/* ===========================================
+   Small Mobile
+=========================================== */
+
+@media(max-width:480px){
+
+    .logo a{
+
+        font-size:28px;
+
+    }
+
+    .product-info h3{
+
+        font-size:18px;
+
+    }
+
+    .price{
+
+        font-size:17px;
+
+    }
+
+    .cart-button{
+
+        font-size:14px;
+
+    }
+
+}
